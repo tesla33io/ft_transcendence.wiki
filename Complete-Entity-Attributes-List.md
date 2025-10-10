@@ -55,9 +55,9 @@
 - `lastGameAt` (Date, nullable) - Last game played
 
 ---
-### **🎮 Basic Tornament Statistics**
-Tournaments won 
-Tournaments Participated
+### **🎮 Basic Tournament Statistics (many tournaments)**
+- `overallTournamentWon` (number) - total number of tournaments won
+- `tournamentsParticipated` (number) - total number of Tournaments Participated
 
 ## **3. MatchHistory Entity** (Game Matches)
 
@@ -66,7 +66,7 @@ Tournaments Participated
 - `user` (User) - Player 1 (foreign key)
 - `opponent` (User) - Player 2 (foreign key)
 
-### **🏆 Tournament Context**
+### **🏆 1 Tournament Context**
 - `tournamentId` (number, nullable) - Tournament ID
 - `tournamentWon` (bool, false, nullable) - if the user won or not 
 
