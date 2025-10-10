@@ -55,6 +55,9 @@
 - `lastGameAt` (Date, nullable) - Last game played
 
 ---
+### **🎮 Basic Tornament Statistics**
+Tournaments won 
+Tournaments Participated
 
 ## **3. MatchHistory Entity** (Game Matches)
 
